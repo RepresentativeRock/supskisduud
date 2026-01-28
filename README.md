@@ -1,0 +1,2 @@
+# supskisduud
+liepajas ekskursija
